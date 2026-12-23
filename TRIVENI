@@ -1,0 +1,42 @@
+[
+  {
+    "organizationId": "68ac200b9536dd4d9e58143a",
+    "organizationName": "TRIVENI GLOBAL SOFTWARE SERVICES LLP",
+    "totalUsers": 103,
+    "currentVersionUsers": 93,
+    "olderVersionUsers": 8,
+    "noVersionReportedUsers": 2,
+    "dataTodayUsers": 93,
+    "dataLastWeekUsers": 7,
+    "firstComparisonDateUsers": 93,
+    "secondComparisonDateUsers": 93,
+    "currentVersionUsersWithoutDataToday": 4,
+    "versionCounts": [
+      {
+        "appVersion": "",
+        "userCount": 2
+      },
+      {
+        "appVersion": "Mac(I): 2.1.9",
+        "userCount": 2
+      },
+      {
+        "appVersion": "Win(I): 2.1.8",
+        "userCount": 2
+      },
+      {
+        "appVersion": "Win(I): 2.1.9",
+        "userCount": 4
+      },
+      {
+        "appVersion": "Win(I): 3.0.0",
+        "userCount": 93
+      }
+    ],
+    "currentVersionPlatformCounts": {
+      "windowsUsers": 0,
+      "macUsers": 0,
+      "unknownPlatformUsers": 93
+    }
+  }
+]

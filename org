@@ -1,0 +1,90 @@
+[
+  {
+    "organizationId": "67cffbdb4a7ec453e2ecd7cc",
+    "organizationName": "EQUEST SOLUTIONS",
+    "totalUsers": 68,
+    "currentVersionUsers": 52,
+    "olderVersionUsers": 14,
+    "noVersionReportedUsers": 2,
+    "dataTodayUsers": 60,
+    "dataLastWeekUsers": 63,
+    "firstComparisonDateUsers": 0,
+    "secondComparisonDateUsers": 60,
+    "currentVersionUsersWithoutDataToday": 1,
+    "versionCounts": [
+      {
+        "appVersion": "",
+        "userCount": 2
+      },
+      {
+        "appVersion": "Linux(I): 2.1.9",
+        "userCount": 6
+      },
+      {
+        "appVersion": "Mac(I): 2.1.9",
+        "userCount": 1
+      },
+      {
+        "appVersion": "Mac(I): 3.0.0",
+        "userCount": 2
+      },
+      {
+        "appVersion": "Win(I): 2.1.8",
+        "userCount": 4
+      },
+      {
+        "appVersion": "Win(I): 2.1.9",
+        "userCount": 3
+      },
+      {
+        "appVersion": "Win(I): 3.0.0",
+        "userCount": 50
+      }
+    ],
+    "currentVersionPlatformCounts": {
+      "windowsUsers": 0,
+      "macUsers": 0,
+      "unknownPlatformUsers": 52
+    }
+  },
+  {
+    "organizationId": "68ac200b9536dd4d9e58143a",
+    "organizationName": "TRIVENI GLOBAL SOFTWARE SERVICES LLP",
+    "totalUsers": 103,
+    "currentVersionUsers": 93,
+    "olderVersionUsers": 8,
+    "noVersionReportedUsers": 2,
+    "dataTodayUsers": 92,
+    "dataLastWeekUsers": 100,
+    "firstComparisonDateUsers": 0,
+    "secondComparisonDateUsers": 92,
+    "currentVersionUsersWithoutDataToday": 4,
+    "versionCounts": [
+      {
+        "appVersion": "",
+        "userCount": 2
+      },
+      {
+        "appVersion": "Mac(I): 2.1.9",
+        "userCount": 2
+      },
+      {
+        "appVersion": "Win(I): 2.1.8",
+        "userCount": 2
+      },
+      {
+        "appVersion": "Win(I): 2.1.9",
+        "userCount": 4
+      },
+      {
+        "appVersion": "Win(I): 3.0.0",
+        "userCount": 93
+      }
+    ],
+    "currentVersionPlatformCounts": {
+      "windowsUsers": 0,
+      "macUsers": 0,
+      "unknownPlatformUsers": 93
+    }
+  }
+]
